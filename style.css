@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Lexend:wght@800&family=Outfit:wght@100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:outfit;
+}
+
+body{
+    background: #dadada;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #131921;
+    padding: 10px 20px;
+    color: #fff;
+    height: 80px;
+} 
+
+.nav-country{
+    display: flex;
+    align-items: end;
+    margin-left: 15px;
+    font-size: 16px;
+    color: #c4c4c4;
+
+}
+
+.nav-country h1{
+    color: #f1f1f1;
+    font-size: 20px;
+}
+
+.nav-search{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+    background-color: #ffff;
+    color: grey;
+    max-width: 1000px;
+    height: 55px;
+    border-radius:6px;
+    
+
+}
+
+.nav-search-category{
+    display: flex;
+    align-items: center;
+    padding: 17px 12px;
+    gap:6px ;
+    background:#e5e5e5;
+    border-radius: 6px 0 0 6px;
+
+
+}
+   
+.nav-search-input{
+    border: none;
+    outline: none;
+    padding-left: 20px;
+    width: 100%;
+    font-size: larger;
+}
+
+.nav-search-icon{
+    max-width: 54px;
+    padding: 8px;
+    background-color: #ffd64f;
+    border-radius: 0 6px 6px 0px;
+}
+
+.nav-language{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    font-weight: 600;
+    margin-left: 5px;
+    font-size: 20px;
+}
+
+
+.nav-text{
+    align-items: center;
+    margin-left: 5px;
+}
+
+.nav-text p{
+    font-size: 16px;
+}
+
+.nav-text h1{
+    font-size:18px;
+}
+
+.nav-returns{
+    align-items: center;
+    margin-left: 5px;
+}
+
+.nav-returns p{
+    font-size: 16px;
+}
+
+.nav-returns h1{
+    font-size: 18px;
+}
+
+.nav-cart{
+    display: flex;
+    align-items: center;
+    margin: 0px 5px;
+}
+
+.nav-bottom{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 8px 20px;
+    background: #232f3e;
+    color: #fff;
+    font-size: 18px;
+
+}
+
+.nav-bottom div{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 500;
+    padding: 7px 10px;
+   
+
+}
+
+.header-slider ul{
+    display: flex;
+    overflow-y: hidden;
+}
+
+.header-img{
+
+    max-width: 100%;
+}
